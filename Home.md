@@ -8,7 +8,7 @@ The needed prerequisites for the flow to function are as follows:
 
 1. Create a new Auto Launch Flow
 2. Create the Lead variable for input which should look like this:   
-![](Images/Input Variable.PNG)
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Input%20Variable.PNG)
 1. Create a Get Records node to query for countries. This node needs to filter for the country that matches the county recorded in the lead address field. 
 1.  
 1. Add a decision node to determine if a county match was retrieved successfully. In this example, there is a branch for if no matching country was found and the default option assumes that one is found. Additional logic can be added here as needed to account for other contingencies such as secondary country fields that also need to be accounted for. 
