@@ -9,17 +9,18 @@ The needed prerequisites for the flow to function are as follows:
 1. Create a new Auto Launch Flow
 2. Create the Lead variable for input which should look like this:   
 ![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Input%20Variable.PNG)
-1. Create a Get Records node to query for countries. This node needs to filter for the country that matches the county recorded in the lead address field. 
-1.  
-1. Add a decision node to determine if a county match was retrieved successfully. In this example, there is a branch for if no matching country was found and the default option assumes that one is found. Additional logic can be added here as needed to account for other contingencies such as secondary country fields that also need to be accounted for. 
-1.  
-1. In this step, add two Assignment nodes to the canvas to correspond to the two options in the decision node that was just added. The assignment corresponding to the Unknown Country option. The second takes the sales territory value from the country record that was retrieved and assigns it to a new sales territory variable.  
-1.  
-1.  
-1. Add an Update Records node to the canvas. This will update the original record that started the flow by taking the Sales Territory variable that was assigned in the previous step and passing it back to the Sales Territory field on the original record. 
- 
+3. Create a Get Records node to query for countries. This node needs to filter for the country that matches the county recorded in the lead address field. 
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Get%20Countries.PNG)  
+4. Add a decision node to determine if a county match was retrieved successfully. In this example, there is a branch for if no matching country was found and the default option assumes that one is found. Additional logic can be added here as needed to account for other contingencies such as secondary country fields that also need to be accounted for. 
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Decision%20Node.PNG)
+5. In this step, add two Assignment nodes to the canvas to correspond to the two options in the decision node that was just added. The assignment corresponding to the Unknown Country option. The second takes the sales territory value from the country record that was retrieved and assigns it to a new sales territory variable.  
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Assign%20Sales%20Territories.PNG)
 
-The overall the flow should look approximately like this 
+6. Add an Update Records node to the canvas. This will update the original record that started the flow by taking the Sales Territory variable that was assigned in the previous step and passing it back to the Sales Territory field on the original record. 
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Update%20Lead.PNG) 
+
+The overall the flow should look approximately like this
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Completed%20Flow.PNG) 
  
 With the flow completed, test it out using the debugger to confirm that everything works as expected and then activate it. 
 
