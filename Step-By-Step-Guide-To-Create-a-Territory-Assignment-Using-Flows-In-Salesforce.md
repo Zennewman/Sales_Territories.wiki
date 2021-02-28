@@ -36,10 +36,10 @@ Since this flow is an autolaunch flow, the next step is the define how it is tri
 ![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Criteria Node.PNG) 
 
 4.	Next, set the immediate action following the decision note to trigger a flow. Select the Territory Assignment flow and add the lead variable as an input into the flow
-![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Criteria Node.PNG) 
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Criteria Node.PNG)
 
 5.	The process should looks like this if it is a new process, or, if it’s an existing one that is being extended, then it may have additional nodes. 
-![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Criteria Node.PNG) 
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Criteria Node.PNG)
 
 
 With both the process and flow activated, the territory assignment is up and running! If this is being built in a sandbox instead of production (as is best practice) then the country file will need to be uploaded to production after the custom object has been pushed for the flow to function properly. 
