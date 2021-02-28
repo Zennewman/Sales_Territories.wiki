@@ -33,7 +33,7 @@ Since this flow is an autolaunch flow, the next step is the define how it is tri
 ![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/When%20The%20Process%20Fires.PNG) 
 
 3.	Next set the criteria node to filter on the condition that the Sales Territory custom field on the Lead we made at the beginning to null values only. This will enable to flow to run on leads where the sales territory hasn’t been assigned yet, but prevent it from running on records where it’s already been assigned. If there is a case where country information is updated and the territory needs to be reassessed, then this criteria might need to be revisited. 
-![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Criteria%Node.PNG) 
+![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Decision%20Node.PNG)
 
 4.	Next, set the immediate action following the decision note to trigger a flow. Select the Territory Assignment flow and add the lead variable as an input into the flow
 ![](https://github.com/Zennewman/Sales_Territories/blob/main/Images/Criteria Node.PNG)
